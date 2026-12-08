@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Mono:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+  <title>lucky me!</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+    } }
+  </script>
+</head>
+<body data-page="home" data-root="">
+  <main class="home">
+    <!-- left column -->
+    <aside class="col-left">
+      <section><div id="calendar"></div></section>
+      <section>
+        <h2 class="section-title">monthly update:</h2>
+        <div id="monthly"></div>
+      </section>
+      <section id="music"></section>
+    </aside>
+
+    <!-- center: flip-through frames (they stay put while you scroll) -->
+    <section class="col-center" id="frames">
+      <div class="stack-wrap">
+        <div class="stack">
+          <button class="arrow prev" aria-label="previous picture">‹</button>
+          <button class="arrow next" aria-label="next picture">›</button>
+        </div>
+        <div class="dots" aria-hidden="true"></div>
+      </div>
+      <article class="home-post" id="home-post"></article>
+    </section>
+
+    <!-- right column -->
+    <aside class="col-right">
+      <section>
+        <h2 class="section-title">welcome!!!</h2>
+        <p id="me-text"></p>
+      </section>
+      <section>
+        <div class="model-box" id="model">
+          <span class="model-label"></span>
+          <span class="model-hint">drag to spin · scroll to zoom</span>
+        </div>
+        <div class="outfits" id="outfits"></div>
+      </section>
+    </aside>
+  </main>
+  <script src="content.js"></script>
+  <script src="js/site.js"></script>
+  <script type="module" src="js/model.js"></script>
+</body>
+</html>
